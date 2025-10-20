@@ -1,0 +1,22 @@
+
+=== Benchmark Summary ===
+Frames read: 1810 | processed: 1810 | written: 1810
+Wall time: 206.70s | Effective FPS (processed): 8.76 | (read): 8.76
+Stage timings (avg ms): infer=31.54, track=3.96, annotate=23.03
+Detections: total=20773 | avg/frame=11.48 | avg conf=0.591
+Top classes: car:19640, person:984, motorcycle:149
+Tracks: avg active/frame=11.48 | max active=16
+Video out: 1280x720 @ 29.97 fps | codec=unknown | stride=1
+VLM: scheduled=104 | completed=0
+[VLM] Raw text: {
+  "primary_color": "unknown",
+  "secondary_color": "unknown",
+  "type": "pickup",
+  "state": "unknown",
+  "make_model": "unknown",
+  "apparel": "unknown",
+  "notable": "unknown"
+}
+[VLM] Parsed attrs: {'primary_color': 'unknown', 'secondary_color': 'unknown', 'type': 'pickup', 'state': 'unknown', 'make_model': 'unknown', 'apparel': 'unknown', 'notable': 'unknown'}
+[VLM] Request finished for track 160
+(new-ai) PS C:\Users\DAB\Desktop\demo>

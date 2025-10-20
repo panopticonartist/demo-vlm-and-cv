@@ -1,0 +1,20 @@
+# Core numerical and utilities
+numpy>=1.24
+tqdm>=4.66.0
+
+# Computer vision
+opencv-python>=4.8.0
+
+# PyTorch (CPU by default). For CUDA, install a matching wheel from PyTorch docs
+# or override this line with the appropriate index extra.
+torch>=2.1.0
+torchvision>=0.16.0
+
+# YOLOv8 and helpers
+ultralytics>=8.1.0
+supervision>=0.17.1
+
+# Optional: load .env and OpenAI client for VLM enrichment
+python-dotenv>=1.0.0
+openai>=1.40.0
+

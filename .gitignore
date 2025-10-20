@@ -1,0 +1,13 @@
+# Ignore everything by default
+*
+
+# Keep this file
+!.gitignore
+
+# Allow only these files to be committed
+!benchmark.txt
+!demo.py
+!demo_out.mp4
+!requirements.txt
+!README.md
+!.env.example
